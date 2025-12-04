@@ -1,5 +1,6 @@
 import ratelimit from "../config/upstash.js"
 
+
 const  ratelimiter = async (req, res, next)=>{
     try{
         const { success } = await ratelimit.limit("my-limit-key")
